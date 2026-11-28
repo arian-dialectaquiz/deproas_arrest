@@ -63,12 +63,6 @@ cross-isobath position of the Brazil Current axis over the slope (Campos et al.
                  value of a predictor fall in one class, so a predictor that moves
                  by steps, as the axis found on the altimetry grid, gets fewer
                  classes.
-
-Everything added to the earlier version (the intervals of the modes, the partition,
-the grid, the reconstruction and the coherence, the parts and the response) draws
-from a random stream of its own and only adds columns, so every number of the
-earlier tables is reproduced unchanged.
-
 Outputs in paper_v3
     tables/fig05_modes.csv         modes by site and level, with intervals
     tables/fig05_partition.csv     split of the variance of the near-bottom temperature, with intervals
